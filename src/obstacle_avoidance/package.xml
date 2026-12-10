@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>obstacle_avoidance</name>
+  <version>0.0.1</version>
+  <description>Autonomous obstacle avoidance node for a ROS 2 mobile robot.</description>
+
+  <maintainer email="abhiramponnada67@gmail.com">abhiram</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <depend>rclpy</depend>
+  <depend>sensor_msgs</depend>
+  <depend>geometry_msgs</depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
